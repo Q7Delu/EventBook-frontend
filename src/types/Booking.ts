@@ -1,10 +1,15 @@
 export interface Booking {
   id: number;
-  num_booked_seats: number;
+  numBookedSeats: number;
   date: string;
-  user_id: number;
-  event_id: number;
-  created_at: string;
-  updated_at: string;
   notes: string;
+  userId: number;
+  eventId: number;
+  userName: string;
+  userSurname: string;
+  eventTitle: string;
+  eventDate: string;
+  eventPlace: string;
+  createdAt: string;
+  updatedAt: string;
 }

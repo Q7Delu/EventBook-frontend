@@ -1,13 +1,13 @@
 import { Route, Routes } from "react-router";
 import Navbar from "./components/Navbar";
 import HomePage from "./pages/HomePage";
-import UsersPage from "./pages/users/UsersPage";
+import UsersPage from "./pages/users/UserPage";
 import UserDetailPage from "./pages/users/UserDetailPage";
 import UserFormPage from "./pages/users/UserFormPage";
-import EventsPage from "./pages/events/EventsPage";
+import EventsPage from "./pages/events/EventPage";
 import EventDetailPage from "./pages/events/EventDetailPage";
 import EventFormPage from "./pages/events/EventFormPage";
-import CategoriesPage from "./pages/categories/CategoriesPage";
+import CategoriesPage from "./pages/categories/CategoryPage";
 import CategoryFormPage from "./pages/categories/CategoryFormPage";
 import BookingsPage from "./pages/bookings/BookingsPage";
 import BookingDetailPage from "./pages/bookings/BookingDetailPage";
